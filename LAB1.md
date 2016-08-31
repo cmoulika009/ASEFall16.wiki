@@ -12,6 +12,6 @@ Welcome to the ASEFall16 wiki!
 **2. **
 **Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph. **
 
-![Iteration1](https://drive.google.com/open?id=0B4HesUE0aI6acG1hdzlnR0dRNnM)
+[Iteration1](https://drive.google.com/open?id=0B4HesUE0aI6acG1hdzlnR0dRNnM) ![Iteration1] (https://scontent-dft4-1.xx.fbcdn.net/v/t34.0-12/14194472_1300229576683749_1352144224_n.png?oh=d43bc062528588a819521a40ac225d59&oe=57CA05E4)
 
 
