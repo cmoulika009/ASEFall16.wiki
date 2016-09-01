@@ -13,8 +13,5 @@ Welcome to the ASEFall16 wiki!
 **2.**
 **Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph**
 
-[Iteration1](https://drive.google.com/open?id=0B4HesUE0aI6acG1hdzlnR0dRNnM) ![Iteration1] (https://scontent-dft4-1.xx.fbcdn.net/v/t34.0-12/14194472_1300229576683749_1352144224_n.png?oh=d43bc062528588a819521a40ac225d59&oe=57CA05E4)
- [Iteration2] (https://drive.google.com/open?id=0B4HesUE0aI6adnlKM2hlNmEza3c)![Iteration1] (https://scontent-dft4-1.xx.fbcdn.net/v/t34.0-12/14182424_1300229586683748_1850011785_n.png?oh=b0077888176e0276db4cbcc9ecf53f81&oe=57C9C563)
-[Iteration3] (https://drive.google.com/open?id=0B4HesUE0aI6adnoyd24tQ19fRkk) ![Iteration3] (https://scontent-dft4-1.xx.fbcdn.net/v/t34.0-12/14182424_1300229586683748_1850011785_n.png?oh=b0077888176e0276db4cbcc9ecf53f81&oe=57C9C563)
-
-
+ ![Iteration1] (https://github.com/pruthvi6767/ASEFall16/blob/master/Documents/LAB1/Iteration1_burndown.png)
+ 
