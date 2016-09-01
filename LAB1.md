@@ -5,9 +5,6 @@ Welcome to the ASEFall16 wiki!
 
 **1. UML Class diagram for the below scenario: Chat application: A user can create an account and add friends using their mobile number or email id. User can chat with any individual from his friends list, User can also create groups and invite his friends to join the group. In addition to that, media like images, video, location can be shared with friends and group**
 
-
-[Class Diagram] (https://drive.google.com/file/d/0B4HesUE0aI6acEdPcHpKSVVIZlk/view?usp=sharing) ![Class Diagram]  (https://scontent-dft4-1.xx.fbcdn.net/v/t34.0-0/p206x206/14218519_1300224063350967_1725880137_n.png?oh=e185a30f00e86662480e4d5ea228b93d&oe=57C8D5E0)
-
 ![altc](https://github.com/pruthvi6767/ASEFall16/blob/master/Documents/LAB1/Chat%20Application_UMLClass.png)
 
 **2.**
