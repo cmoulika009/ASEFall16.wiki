@@ -5,13 +5,13 @@ Welcome to the ASEFall16 wiki!
 
 **1. UML Class diagram for the below scenario: Chat application: A user can create an account and add friends using their mobile number or email id. User can chat with any individual from his friends list, User can also create groups and invite his friends to join the group. In addition to that, media like images, video, location can be shared with friends and group**
 
-![altc](https://github.com/pruthvi6767/ASEFall16/blob/master/Documents/LAB1/Chat%20Application_UMLClass.png)
+![altc](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB1/Documents/Chat%20Application_UMLClass.png)
 
 **2.**
 **Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph**
 
- ![Iteration1] (https://github.com/pruthvi6767/ASEFall16/blob/master/Documents/LAB1/Iteration1_burndown.png)
+ ![Iteration1] (https://github.com/pruthvi6767/ASEFall16/blob/master/LAB1/Documents/Iteration1_burndown.png)
 
-![Iteration2](https://github.com/pruthvi6767/ASEFall16/blob/master/Documents/LAB1/Iteration2_burndown.png)
-![Iteration3](https://github.com/pruthvi6767/ASEFall16/blob/master/Documents/LAB1/Iteration3_burndown.png)
+![Iteration2](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB1/Documents/Iteration2_burndown.png)
+![Iteration3](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB1/Documents/Iteration3_burndown.png)
  
