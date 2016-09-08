@@ -34,4 +34,4 @@ Welcome to the ASEFall16 wiki!
 
 
 
- ![Weather](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB2/Document/temp.png)
+ ![Weather](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB2/Document/weath.png)
