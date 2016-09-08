@@ -14,7 +14,7 @@ Welcome to the ASEFall16 wiki!
 **Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.**
 
 
-[https://github.com/pruthvi6767/ASEFall16/blob/master/LAB2/Document/wireframe.pdf](pdf)
+![pdf](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB2/Document/wireframe.pdf)
 
 ![WireFrame](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB2/Document/WireFrame.png)
 
