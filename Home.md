@@ -3,3 +3,11 @@
 Welcome to the ASEFall16 wiki!
 
 # **This wiki page is one stop for all the Advanced Software Engineering tutorial and project documentation**
+
+**Lab Submission Wiki links:**
+
+**Lab1 wiki page @**   [Avocado](https://github.com/pruthvi6767/ASEFall16/wiki/LAB1)
+
+**Lab2 wiki page @**   [Blueberry](https://github.com/pruthvi6767/ASEFall16/wiki/LAB2)
+
+**Lab3 wiki page @**   [Cherry](https://github.com/pruthvi6767/ASEFall16/wiki/LAB3)
