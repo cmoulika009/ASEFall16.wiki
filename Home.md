@@ -4,6 +4,8 @@ Welcome to the ASEFall16 wiki!
 
 # **This wiki page is one stop for all the Advanced Software Engineering tutorial and project documentation**
 
+<script type="text/javascript" src="https://platform.linkedin.com/badges/js/profile.js" async defer></script>
+
 **Lab Submission Wiki links:**
 
 **Lab1 wiki page @**   [Avocado](https://github.com/pruthvi6767/ASEFall16/wiki/LAB1)
