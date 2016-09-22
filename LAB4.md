@@ -8,7 +8,7 @@ Welcome to the ASEFall16 wiki!
 
 _The android app developed for this lab enables the user to login(username: pruthvi.vkb password: pruthvi) and then in the home screen the user can perform the sentiment analysis on any text. _
 _IDE: Android studio_
-_Module/Framework: okhttp module for http request/response_
+_Module/Framework: okhttp module for http request/response_ _REST Service: Sentigem API_
 
 
 ![AppLaunchIcon](https://github.com/pruthvi6767/ASEFall16/blob/master/LAB4/Document/launch.jpeg)
