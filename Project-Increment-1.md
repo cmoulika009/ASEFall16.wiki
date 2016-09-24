@@ -51,7 +51,7 @@ For more information please click below link for complete documentation of Incre
 
 **Sequence Diagram**
 
-<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Sequence%20diagram.png" alt="AndroidLogin"  height=300px width=600px hspace="60">
+<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Sequence%20diagram.png" alt="AndroidLogin"  height=400px width=650px hspace="60">
 
 <h3><b><u>Wireframes:</u></b></h3>
 * The below are the wireframes for Login and Registration Pages.
