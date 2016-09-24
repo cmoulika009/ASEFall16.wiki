@@ -19,7 +19,7 @@ For more information please click below link for complete documentation of Incre
 
 <h3><b><u>Technologies Used:</u></b></h3> Bootstrap, Angular JS, Android Studio, HTML, CSS, Java, Oauth 2.0
 
-<h3><b><u>Project Increments and tasks:</u></b></h3>
+<h3><b><u>Project Plan:</u></b></h3>
 
 **Project Increments:**
 
@@ -72,3 +72,5 @@ For more information please click below link for complete documentation of Incre
 <img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Login.jpg" alt="WebLogin" height=400px width=600px hspace="60"><br/><br/>
 <img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Fb%20Login.jpg" alt="WebLogin" height=400px width=600px hspace="60"><br/><br/>
 <img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Registration.jpg" alt="WebLogin" height=400px width=600px hspace="60"><br/><br/>
+
+<h3><b><u>Bibliography:</u></b></h3>
