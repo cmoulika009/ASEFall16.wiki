@@ -19,15 +19,15 @@ The word building game with images consists of three levels. Further, We have al
 
 **Zenhub Issues:**
 
-<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/ZenhubIssues.PNG"  height=300px width=600px hspace="60">
+<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/ZenhubIssues.PNG"  height=350px width=600px hspace="60">
 
 **Tasks Assignment Status in Board:** 
 
-<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/ZenhubTaskAssignment.PNG"  height=300px width=600px hspace="60">
+<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/ZenhubTaskAssignment.PNG"  height=350px width=600px hspace="60">
 
 **Burndown Chat of Increment 1**
 
-<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Burndowngraph.PNG"  height=300px width=600px hspace="60">
+<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Burndowngraph.PNG"  height=450px width=600px hspace="60">
 
 <h3><b><u>UML Diagrams:</u></b></h3>
 
