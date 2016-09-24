@@ -34,8 +34,8 @@ The word building game with images consists of three levels. Further, We have al
 <h3><b><u>Wireframes:</u></b></h3>
 * The below are the wireframes for Login and Registration Pages.
 
-<h3><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Android%20Login.jpg" alt="Android" height=400px hspace="60"> 
-<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Android%20Register.jpg" alt="Android" height=400px hspace="30"></h3><br/><br/>
+<h3><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Android%20Login.jpg" alt="Android" height=500px hspace="60"> 
+<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Android%20Register.jpg" alt="Android" height=500px hspace="30"></h3><br/><br/>
 <img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Web%20Web%20Login.jpg" alt="WebLogin" height=400px width=600px hspace="70"><br/><br/>
 <img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Web%20Registration.jpg" alt="WebLogin" height=400px width=600px hspace="70"><br/><br/>
 
@@ -44,9 +44,8 @@ The word building game with images consists of three levels. Further, We have al
 * Here the user can login or register from both android and web application.
 * The user can also login through social logins, Facebook and Google.
 * Once the user logs in he will be redirected to home page.
-
-<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Android_login.jpg" alt="AndroidLogin" height=500px width=300px hspace="60">
-<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Android_signup.jpg" alt="AndroidSignup" height=500px width=300px><br/><br/>
+<h3><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Android_login.jpg" alt="Android" height=500px hspace="60"> 
+<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Android_signup.jpg" alt="Android" height=500px hspace="30"></h3>
 <img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Home.jpg" alt="WebLogin" height=400px width=600px hspace="60"><br/><br/>
 <img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Login.jpg" alt="WebLogin" height=400px width=600px hspace="60"><br/><br/>
 <img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Fb%20Login.jpg" alt="WebLogin" height=400px width=600px hspace="60"><br/><br/>
