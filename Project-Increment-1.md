@@ -34,8 +34,8 @@ The word building game with images consists of three levels. Further, We have al
 <h3><b><u>Wireframes:</u></b></h3>
 * The below are the wireframes for Login and Registration Pages.
 
-<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Android%20Login.jpg" alt="AndroidLogin" height=500px width=300px hspace="20">
-<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Android%20Register.jpg" alt="AndroidSignup" height=500px width=300px hspace="30"><br/><br/>
+<h3><img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Android%20Login.jpg" alt="Android" height=400px hspace="60"> 
+<img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Android%20Register.jpg" alt="Android" height=400px hspace="30"></h3><br/><br/>
 <img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Web%20Web%20Login.jpg" alt="WebLogin" height=400px width=600px hspace="70"><br/><br/>
 <img src="https://github.com/pruthvi6767/ASEFall16/blob/master/Project/Increment_1/Documentation/Web%20Registration.jpg" alt="WebLogin" height=400px width=600px hspace="70"><br/><br/>
 
