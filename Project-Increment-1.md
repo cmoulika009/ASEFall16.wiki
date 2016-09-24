@@ -75,5 +75,7 @@ For more information click this <a href="https://github.com/pruthvi6767/ASEFall1
 
 <h3><b><u>Bibliography:</u></b></h3>
 http://scrapelogo.com/dead-simple-api/
+
 http://catchoom.com/documentation/image-recognition-api/
+
 http://fastandfluid.com/publicdownloads/AngularJSIn60MinutesIsh_DanWahlin_May2013.pdf
