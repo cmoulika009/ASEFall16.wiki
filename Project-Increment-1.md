@@ -15,6 +15,8 @@ The main aim of this phase is to provide an overview of the project and the task
  In addition to these the application also includes the logo identification game with a recommendation system to suggest logos of other similar organizations. Moreover, we would like to also include celebrity identification using their images. All these services are offered only when the user registers in the application. We are also including the social sign in plugins so that any user can login without the hassle of signup/registration forms.
 The word building game with images consists of three levels. Further, We have also included the kid and adult mode in the app which distinguishes the complete view/game experience and the difficulty in levels of the game.
 
+<h3><b><u>Technologies Used:</u></b></h3> Bootstrap, Angular JS, Android Studio, HTML, CSS, Java
+
 <h3><b><u>Project Increments and tasks:</u></b></h3>
 
 **Zenhub Issues:**
